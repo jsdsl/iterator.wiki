@@ -64,10 +64,10 @@ next(): E | undefined;
 
 #### `#forEach`
 
-Performs the specified action for all of the remaining elements in this iterator.
+Performs the specified action for all of the remaining elements in this Iterator.
 
 **Parameters**:
- - **callback** The action to perform on the remaining elements of this iterator.
+ - **callback** The action to perform on the remaining elements of this Iterator.
  
 **Returns** Void.
 
@@ -79,12 +79,12 @@ forEach(callback: (element: E) => any): void;
 
 #### `#remove`
 
-Removes and returns the last element returned by the #next() method from the underlying data structure.
+Removes and returns the last element returned by the [`#next`](#next) method from the underlying data structure.
 
 **Parameters**:
  - _None_
 
-**Returns** The last element returned by the #next() method.
+**Returns** The last element returned by the [`#next`](#next) method.
 
 ```typescript
 remove?(): E | undefined;
@@ -94,7 +94,7 @@ remove?(): E | undefined;
 
 #### `#reset`
 
-Resets this iterator back to it's initial position, readying it to iterate over the underlying collection from
+Resets this Iterator back to it's initial position, readying it to iterate over the underlying collection from
 the 'beginning' again.
 
 **Parameters**:
