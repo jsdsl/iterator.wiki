@@ -126,7 +126,7 @@ syntax, rather than more verbose iteration (i.e. using a 'while' loop).
 
 #### `#getIterableIterator`
 
-This method is simply an ease-of-understanding alias method for the [Symbol.iterator] method.
+This method is simply an ease-of-understanding alias method for the [`#[Symbol.iterator]`](#symboliterator) method.
 
 **Parameters**:
  - _None_
