@@ -8,7 +8,6 @@
    - [`#forEach`](#foreach)
    - [`#remove`](#remove)
    - [`#reset`](#reset)
-   - [`#[Symbol.iterator]`](#symboliterator)
    - [`#getIterableIterator`](#getiterableiterator)
 
 ## Structure
@@ -104,22 +103,6 @@ the 'beginning' again.
 
 ```typescript
 reset?(): void;
-```
-
----
-
-#### `#[Symbol.iterator]`
-
-Returns an instance of an IterableIterator that allows 'this' to be iterable using the baked-in 'for...of'
-syntax, rather than more verbose iteration (i.e. using a 'while' loop).
-
-**Parameters**:
- - _None_
-
-**Returns** An instance of an IterableIterator.
-
-```typescript
-[Symbol.iterator](): IterableIterator<E>;
 ```
 
 ---
