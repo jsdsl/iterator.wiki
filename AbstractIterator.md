@@ -39,7 +39,7 @@ Returns an iterator over the element contents of this AbstractIterable.
 **Returns** An iterator over the element contents of this AbstractIterable.
 
 ```typescript
-iterator(): Iterator<E>;
+public abstract iterator(): Iterator<E>;
 ```
 
 ---
@@ -56,5 +56,5 @@ Returns an instance of an IterableIterator that allows 'this' to be iterable usi
 **Returns** An instance of an IterableIterator.
 
 ```typescript
-[Symbol.iterator](): IterableIterator<E>;
+public [Symbol.iterator](): IterableIterator<E> { ... }
 ```
