@@ -32,12 +32,14 @@ interface Iterator<E> { ... }
 
 #### `#hasNext`
 
-Returns true if an immediate call to [`#next`](#next) would return a meaningful result.
+Returns true if a call to [`#next`](#next) would return a valid and meaningful result after calling this method.
+
+A 'valid and meaningful result' entails that the result is an actual element of the underlying structure that this AbstractIterator is iterating over. This is to help distinguish from undefined values that were actually present in the underlying structure versus the undefined value that is returned from [`#next`](#next) when all other valid results are exhausted.
 
 **Parameters**:
  - _None_
 
-**Returns** true if an immediate call to [`#next`](#next) would return a meaningful result.
+**Returns** true if a call to [`#next`](#next) would return a valid and meaningful result.
 
 ```typescript
 hasNext(): boolean;
@@ -47,12 +49,12 @@ hasNext(): boolean;
 
 #### `#next`
 
-Returns the next element this iterator has to iterate over.
+Returns the next element this Iterator has to iterate over, over undefined if there are no more valid element to return.
 
 **Parameters**:
  - _None_
 
-**Returns** The next element this iterator has.
+**Returns** The next element this Iterator has to iterate over, over undefined if there are no more valid element to return.
 
 ```typescript
 next(): E | undefined;
