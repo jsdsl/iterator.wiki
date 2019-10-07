@@ -1,0 +1,138 @@
+## Table of Contents
+
+ - [Structure](#structure)
+ - [Documentation](#documentation)
+   - [`Iterator`](#iterator)
+   - [`#hasNext`](#hasnext)
+   - [`#next`](#next)
+   - [`#forEach`](#foreach)
+   - [`#remove`](#remove)
+   - [`#reset`](#reset)
+   - [`#[Symbol.iterator]`](#symboliterator)
+   - [`#getIterableIterator`](#getiterableiterator)
+
+## Structure
+
+TODO
+
+## Documentation
+
+#### `Iterator`
+
+An interface representing the general form of a type that can iterate over some collection of elements of type E.
+
+**Type Parameters**:
+ - **E** The type of the elements that will be iterated over by a given instance of this class.
+
+```typescript
+interface Iterator<E> { ... }
+```
+
+---
+
+#### `#hasNext`
+
+Returns true if an immediate call to [`#next`](#next) would return a meaningful result.
+
+**Parameters**:
+ - _None_
+
+**Returns** true if an immediate call to [`#next`](#next) would return a meaningful result.
+
+```typescript
+hasNext(): boolean;
+```
+
+---
+
+#### `#next`
+
+Returns the next element this iterator has to iterate over.
+
+**Parameters**:
+ - _None_
+
+**Returns** The next element this iterator has.
+
+```typescript
+next(): E | undefined;
+```
+
+---
+
+#### `#forEach`
+
+Performs the specified action for all of the remaining elements in this iterator.
+
+**Parameters**:
+ - **callback** The action to perform on the remaining elements of this iterator.
+ 
+**Returns** Void.
+
+```typescript
+forEach(callback: (element: E) => any): void;
+```
+
+---
+
+#### `#remove`
+
+Removes and returns the last element returned by the #next() method from the underlying data structure.
+
+**Parameters**:
+ - _None_
+
+**Returns** The last element returned by the #next() method.
+
+```typescript
+remove?(): E | undefined;
+```
+
+---
+
+#### `#reset`
+
+Resets this iterator back to it's initial position, readying it to iterate over the underlying collection from
+the 'beginning' again.
+
+**Parameters**:
+ - _None_
+
+**Returns** Void.
+
+```typescript
+reset?(): void;
+```
+
+---
+
+#### `#[Symbol.iterator]`
+
+Returns an instance of an IterableIterator that allows 'this' to be iterable using the baked-in 'for...of'
+syntax, rather than more verbose iteration (i.e. using a 'while' loop).
+
+**Parameters**:
+ - _None_
+
+**Returns** An instance of an IterableIterator.
+
+```typescript
+[Symbol.iterator](): IterableIterator<E>;
+```
+
+---
+
+#### `#getIterableIterator`
+
+This method is simply an ease-of-understanding alias method for the [Symbol.iterator] method.
+
+**Parameters**:
+ - _None_
+
+**Returns** An instance of an IterableIterator.
+
+**See** [`Iterator#[Symbol.iterator]`](#symboliterator)
+
+```typescript
+getIterableIterator(): IterableIterator<E>;
+```
